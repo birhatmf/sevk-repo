@@ -35,3 +35,8 @@ node_modules/
 .env.development.local
 .env.test.local
 .env.production.local
+# Dependencies & env
+**/node_modules/
+**/.env
+**/.env.*
+!**/.env.example
